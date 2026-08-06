@@ -35,7 +35,7 @@ The data flows step-by-step through the following pipeline:
 ---
 
 ## Project Structure
-
+```text
 End-to-End-Azure-Data-Engineering-Real-Time-Project/
 │
 ├── adf/                # Data Factory pipelines and setup files
